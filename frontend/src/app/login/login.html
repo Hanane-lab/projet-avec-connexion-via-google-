@@ -1,0 +1,11 @@
+<div class="container mt-5">
+
+  <input class="form-control" [(ngModel)]="email" placeholder="email">
+  <input class="form-control" [(ngModel)]="password" placeholder="password" type="password">
+
+  <button class="btn btn-primary" (click)="login()">Connexion</button>
+
+  <button (click)="googleLogin()" class="btn btn-danger mt-3">
+    Login with Google
+  </button>
+</div>
